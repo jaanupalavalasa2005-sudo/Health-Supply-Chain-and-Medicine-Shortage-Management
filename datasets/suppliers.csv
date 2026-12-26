@@ -1,0 +1,4 @@
+supplier_id,supplier_name,location,capacity,reliability
+S1,MedLife,Hyderabad,1000,0.95
+S2,HealthPlus,Vijayawada,800,0.9
+S3,CarePharma,Visakhapatnam,1200,0.92

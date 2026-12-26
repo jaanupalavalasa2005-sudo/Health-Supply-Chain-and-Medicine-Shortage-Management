@@ -1,0 +1,5 @@
+hospital_name,location,medicine_name,shortage_start,shortage_end,status
+Safdarjung Hospital,Delhi,Azithromycin 500 mg,2013-12-21,2014-01-12,Historical stock-out
+Safdarjung Hospital,Delhi,Amphotericin B 50 mg,2012-07-28,2012-10-12,Historical stock-out
+Safdarjung Hospital,Delhi,Ceftriaxone Sodium 1 g,2014-01-04,2014-02-17,Historical stock-out
+Safdarjung Hospital,Delhi,Dexamethasone Injection,2013-11-16,2014-01-03,Historical stock-out

@@ -1,0 +1,7 @@
+warehouse_id,medicine_id,available_stock
+W1,M1,500
+W1,M2,300
+W1,M3,200
+W2,M1,400
+W2,M2,350
+W2,M3,250

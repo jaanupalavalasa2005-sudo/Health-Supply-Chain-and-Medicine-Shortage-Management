@@ -1,0 +1,10 @@
+hospital_id,medicine_id,required_quantity
+H1,M1,300
+H1,M2,200
+H1,M3,150
+H2,M1,250
+H2,M2,180
+H2,M3,100
+H3,M1,350
+H3,M2,250
+H3,M3,180
